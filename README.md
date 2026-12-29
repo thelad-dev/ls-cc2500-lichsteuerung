@@ -2,7 +2,7 @@
 
 ESPHome-Firmware für einen ESP8266 (D1 mini) mit CC2500-Funkmodul. Sie empfängt Pakete auf 2,4 GHz, um das Funkprotokoll einer L&S-Emotion-Küchenbeleuchtung zu untersuchen.
 
-**Stand:** reiner Empfänger zur Analyse. Senden und damit das Schalten der Leuchten ist noch nicht eingebaut.
+**Stand:** Das Gerät ist stillgelegt. Die Firmware ist ein reiner Empfänger zur Analyse. Senden und damit das Schalten der Leuchten ist noch nicht eingebaut.
 
 ## Dateien
 
@@ -33,9 +33,10 @@ CSN, PA_EN und RX_EN setzt `set_pins(15, 16, 0)` in der YAML-Datei. Ist SCK, MIS
    wifi_password: "..."
    ap_password: "..."
    ota_password: "..."
+   api_encryption_key: "..."
    ```
 
-2. Unter `api: encryption: key:` einen eigenen Schlüssel eintragen. Der Schlüssel im Repo ist öffentlich und darf nicht verwendet werden. Einen neuen erzeugt `openssl rand -base64 32`.
+2. Für `api_encryption_key` einen eigenen Schlüssel erzeugen: `openssl rand -base64 32`. Der Schlüssel aus älteren Ständen dieses Repos ist öffentlich und darf nicht verwendet werden.
 
 3. Bauen und flashen:
 

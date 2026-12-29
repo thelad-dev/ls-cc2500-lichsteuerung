@@ -1,5 +1,5 @@
 substitutions:
-  fw_version: "2026-06-16"
+  fw_version: "2026-12-29"
 
 esphome:
   name: cc2500-8266
@@ -46,7 +46,7 @@ wifi:
 
 api:
   encryption:
-    key: bip/2WNdPXJ1jCvXOPDWvzgF0ou4IZl/Bcwi9a56j6Q=
+    key: !secret api_encryption_key
 
 ota:
   - platform: esphome

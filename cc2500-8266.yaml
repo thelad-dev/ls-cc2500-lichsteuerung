@@ -1,5 +1,5 @@
 substitutions:
-  fw_version: "2026-12-29"
+  fw_version: "2026-12-30"
 
 esphome:
   name: cc2500-8266

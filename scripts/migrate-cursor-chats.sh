@@ -14,8 +14,10 @@ OLD_PATH="${WORKSPACES}/${OLD_NAME}"
 NEW_PATH="${WORKSPACES}/${NEW_NAME}"
 OLD_WS="${NEW_PATH}/${NEW_NAME}.code-workspace"
 CURSOR_PROJ="${HOME}/.cursor/projects"
-OLD_PROJ="home-ladwein-Workspaces-${OLD_NAME}"
-NEW_PROJ="home-ladwein-Workspaces-${NEW_NAME}"
+PROJ_PREFIX="${WORKSPACES#/}"
+PROJ_PREFIX="${PROJ_PREFIX//\//-}"
+OLD_PROJ="${PROJ_PREFIX}-${OLD_NAME}"
+NEW_PROJ="${PROJ_PREFIX}-${NEW_NAME}"
 
 echo "==> Workspace-Ordner-Symlink (Legacy-Pfad)"
 if [[ ! -e "${OLD_PATH}" ]]; then
